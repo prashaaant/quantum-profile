@@ -73,16 +73,23 @@ document.addEventListener('DOMContentLoaded', function() {
         });
     });
 
-    // 5. Add loading animation for profile image
-    const profileImage = document.querySelector('.profile-image img');
-    if (profileImage) {
-        profileImage.addEventListener('load', function() {
-            this.style.opacity = '1';
-            this.style.transition = 'opacity 0.3s ease';
-        });
-        
-        // Set initial opacity
-        profileImage.style.opacity = '0';
+    // 5. Add loading animation for site logo image
+    const logoImage = document.querySelector('.site-logo img');
+    if (logoImage) {
+        const showImage = () => {
+            logoImage.style.opacity = '1';
+            logoImage.style.transition = 'opacity 0.3s ease';
+        };
+
+        logoImage.style.opacity = '0';
+        logoImage.addEventListener('load', showImage);
+
+        // Cached images may already be complete before the listener runs
+        if (logoImage.complete && logoImage.naturalWidth > 0) {
+            showImage();
+        }
+
+        logoImage.addEventListener('error', showImage);
     }
 
     // 6. Add scroll-based animations (optional)
@@ -159,12 +166,8 @@ style.textContent = `
         text-decoration: underline;
     }
     
-    .profile-image img {
-        transition: transform 0.2s ease;
-    }
-    
-    .profile-image:hover img {
-        transform: scale(1.05);
+    .site-logo:hover {
+        text-decoration: none;
     }
     
     .experience-item:hover,
