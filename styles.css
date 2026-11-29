@@ -229,6 +229,10 @@ body {
     background: #3fb950;
 }
 
+.list-status.is-reading::before {
+    background: #6366f1;
+}
+
 .list-status.is-beta::before {
     background: #d29922;
 }
