@@ -214,29 +214,6 @@ body {
     white-space: nowrap;
 }
 
-.list-status::before {
-    content: '';
-    display: inline-block;
-    width: 6px;
-    height: 6px;
-    border-radius: 50%;
-    background: #c4c4c4;
-    margin-right: 7px;
-    vertical-align: 1px;
-}
-
-.list-status.is-shipped::before {
-    background: #3fb950;
-}
-
-.list-status.is-reading::before {
-    background: #6366f1;
-}
-
-.list-status.is-beta::before {
-    background: #d29922;
-}
-
 /* Footer pieces */
 .mono {
     font-family: 'IBM Plex Mono', monospace;
