@@ -144,6 +144,109 @@ body {
     color: #737373;
 }
 
+/* Updated date in the header */
+.site-updated {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 12px;
+    line-height: 20px;
+    letter-spacing: 0.02em;
+    text-transform: uppercase;
+    color: #a3a3a3;
+}
+
+/* Work and Reading lists (no dividers; spacing does the work) */
+.list-section {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    width: 100%;
+}
+
+.list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    width: 100%;
+}
+
+.list-row {
+    display: grid;
+    grid-template-columns: 64px 1fr auto;
+    gap: 16px;
+    align-items: baseline;
+}
+
+.list-year {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 13px;
+    line-height: 24px;
+    color: #a3a3a3;
+}
+
+.list-main {
+    display: flex;
+    flex-direction: column;
+}
+
+.list-title {
+    font-size: 16px;
+    line-height: 24px;
+    color: #1a202c;
+}
+
+.list-sub,
+.list-by {
+    font-size: 14px;
+    line-height: 22px;
+    color: #737373;
+}
+
+.list-by {
+    color: #a3a3a3;
+}
+
+.list-status {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 12px;
+    line-height: 24px;
+    color: #737373;
+    white-space: nowrap;
+}
+
+.list-status::before {
+    content: '';
+    display: inline-block;
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: #c4c4c4;
+    margin-right: 7px;
+    vertical-align: 1px;
+}
+
+.list-status.is-shipped::before {
+    background: #3fb950;
+}
+
+.list-status.is-beta::before {
+    background: #d29922;
+}
+
+/* Footer pieces */
+.mono {
+    font-family: 'IBM Plex Mono', monospace;
+}
+
+.nowrap {
+    white-space: nowrap;
+}
+
+.sep {
+    margin: 0 10px;
+    color: #c4c4c4;
+}
+
 [hidden] {
     display: none !important;
 }
@@ -313,6 +416,7 @@ body {
     }
     
     .section-title,
+    .list-title,
     .experience-title,
     .contact-text {
         font-size: 14px;
@@ -321,6 +425,17 @@ body {
 
     .experience-date {
         font-size: 12px;
+        line-height: 20px;
+    }
+
+    .list-row {
+        grid-template-columns: 44px 1fr;
+        column-gap: 12px;
+        row-gap: 2px;
+    }
+
+    .list-status {
+        grid-column: 2;
         line-height: 20px;
     }
 }
