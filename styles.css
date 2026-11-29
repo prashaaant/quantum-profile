@@ -139,9 +139,10 @@ body {
 }
 
 .local-time {
-    font-size: 14px;
-    line-height: 22px;
-    color: #737373;
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 13px;
+    line-height: 24px;
+    color: #a3a3a3;
 }
 
 /* Updated date in the header */
