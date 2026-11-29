@@ -105,8 +105,8 @@ body {
 }
 
 .intro-text {
-    font-size: 16px;
-    line-height: 28px;
+    font-size: 15px;
+    line-height: 26px;
     color: #1a202c;
     font-weight: 400;
 }
@@ -139,10 +139,13 @@ body {
 }
 
 .local-time {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
     font-family: 'IBM Plex Mono', monospace;
-    font-size: 13px;
+    font-size: 12px;
     line-height: 24px;
-    color: #a3a3a3;
+    color: #808080;
 }
 
 /* Updated date in the header */
@@ -152,14 +155,14 @@ body {
     line-height: 20px;
     letter-spacing: 0.02em;
     text-transform: uppercase;
-    color: #a3a3a3;
+    color: #808080;
 }
 
 /* Work and Reading lists (no dividers; spacing does the work) */
 .list-section {
     display: flex;
     flex-direction: column;
-    gap: 12px;
+    gap: 8px;
     width: 100%;
 }
 
@@ -167,22 +170,22 @@ body {
     list-style: none;
     display: flex;
     flex-direction: column;
-    gap: 16px;
+    gap: 10px;
     width: 100%;
 }
 
 .list-row {
     display: grid;
-    grid-template-columns: 64px 1fr auto;
+    grid-template-columns: 56px 1fr auto;
     gap: 16px;
     align-items: baseline;
 }
 
 .list-year {
     font-family: 'IBM Plex Mono', monospace;
-    font-size: 13px;
+    font-size: 12px;
     line-height: 24px;
-    color: #a3a3a3;
+    color: #808080;
 }
 
 .list-main {
@@ -191,27 +194,23 @@ body {
 }
 
 .list-title {
-    font-size: 16px;
+    font-size: 15px;
     line-height: 24px;
     color: #1a202c;
 }
 
 .list-sub,
 .list-by {
-    font-size: 14px;
-    line-height: 22px;
-    color: #737373;
-}
-
-.list-by {
-    color: #a3a3a3;
+    font-size: 15px;
+    line-height: 24px;
+    color: #808080;
 }
 
 .list-status {
     font-family: 'IBM Plex Mono', monospace;
     font-size: 12px;
     line-height: 24px;
-    color: #737373;
+    color: #808080;
     white-space: nowrap;
 }
 
@@ -267,9 +266,9 @@ body {
 }
 
 .section-title {
-    font-size: 16px;
-    line-height: 24px;
-    color: #737373;
+    font-size: 13px;
+    line-height: 20px;
+    color: #808080;
     font-weight: 400;
     margin: 0;
 }
@@ -416,12 +415,10 @@ body {
     }
     
     .intro-text {
-        font-size: 14px;
-        line-height: 24px;
+        font-size: 15px;
+        line-height: 26px;
     }
     
-    .section-title,
-    .list-title,
     .experience-title,
     .contact-text {
         font-size: 14px;
