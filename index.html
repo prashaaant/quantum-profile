@@ -4,6 +4,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Prashant - Product Designer</title>
+    <link rel="icon" type="image/png" href="assets/favicon.png">
+    <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
@@ -15,9 +17,7 @@
             <a href="./" class="site-logo" aria-label="Go to home">
                 <img src="assets/profile.jpg" alt="Prashant Chauhan" />
             </a>
-            <nav class="site-nav" aria-label="Main navigation">
-                <!-- Future links: Work, About, etc. -->
-            </nav>
+            <p class="site-updated">Updated 29.11.2026</p>
         </div>
     </header>
     <div class="container">
@@ -47,6 +47,67 @@
                     </div>
                 </div>
             </div>
+
+            <section class="list-section" aria-labelledby="work-title">
+                <h2 class="section-title" id="work-title">Work</h2>
+                <ul class="list">
+                    <li class="list-row">
+                        <span class="list-year">2026</span>
+                        <span class="list-main">
+                            <span class="list-title">Incident investigation <span class="list-by">at Atlassian</span></span>
+                        </span>
+                        <span class="list-status is-beta">beta</span>
+                    </li>
+                    <li class="list-row">
+                        <span class="list-year">2025</span>
+                        <span class="list-main">
+                            <span class="list-title">Assessment integrity <span class="list-by">at Wayground</span></span>
+                        </span>
+                        <span class="list-status is-shipped">shipped</span>
+                    </li>
+                    <li class="list-row">
+                        <span class="list-year">2024</span>
+                        <span class="list-main">
+                            <span class="list-title">Language learning app <span class="list-by">at Airlearn</span></span>
+                        </span>
+                        <span class="list-status is-shipped">shipped</span>
+                    </li>
+                    <li class="list-row">
+                        <span class="list-year">2022</span>
+                        <span class="list-main">
+                            <span class="list-title">Learner app and home redesign <span class="list-by">at Unacademy</span></span>
+                        </span>
+                        <span class="list-status is-shipped">shipped</span>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="list-section" aria-labelledby="reading-title">
+                <h2 class="section-title" id="reading-title">Reading</h2>
+                <ul class="list">
+                    <li class="list-row">
+                        <span class="list-year">now</span>
+                        <span class="list-main">
+                            <span class="list-title">Blink <span class="list-by">by Malcolm Gladwell</span></span>
+                        </span>
+                        <span class="list-status is-reading">reading</span>
+                    </li>
+                    <li class="list-row">
+                        <span class="list-year"></span>
+                        <span class="list-main">
+                            <span class="list-title">The Story of Philosophy <span class="list-by">by Will Durant</span></span>
+                        </span>
+                        <span class="list-status is-reading">reading</span>
+                    </li>
+                    <li class="list-row">
+                        <span class="list-year">past</span>
+                        <span class="list-main">
+                            <span class="list-title">The Odyssey <span class="list-by">by Homer</span></span>
+                        </span>
+                        <span class="list-status">read</span>
+                    </li>
+                </ul>
+            </section>
 
             <div class="experience-section" hidden>
                 <h3 class="section-title">Experience</h3>
@@ -82,7 +143,7 @@
             </div>
 
             <footer class="site-footer">
-                <p class="local-time"><span id="local-time">--:--</span> in Bangalore, India</p>
+                <p class="local-time"><span id="local-time" class="mono">--:--</span><span class="sep" aria-hidden="true">·</span><span class="nowrap">Bangalore, India</span><span class="sep" aria-hidden="true">·</span><span class="nowrap">Last trek: Gokarna beach</span></p>
             </footer>
         </div>
     </div>
