@@ -31,3 +31,15 @@ document.addEventListener('DOMContentLoaded', function() {
         logoImage.addEventListener('error', showImage);
     }
 });
+
+// Local time in Bangalore for the footer
+function updateLocalTime() {
+    const el = document.getElementById('local-time');
+    if (!el) return;
+    el.textContent = new Date()
+        .toLocaleTimeString('en-US', { timeZone: 'Asia/Kolkata', hour: 'numeric', minute: '2-digit', hour12: true })
+        .replace(' ', '')
+        .toLowerCase();
+}
+updateLocalTime();
+setInterval(updateLocalTime, 30000);
