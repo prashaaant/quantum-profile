@@ -215,17 +215,8 @@ body {
 }
 
 /* Footer pieces */
-.mono {
-    font-family: 'IBM Plex Mono', monospace;
-}
-
 .nowrap {
     white-space: nowrap;
-}
-
-.sep {
-    margin: 0 10px;
-    color: #c4c4c4;
 }
 
 [hidden] {
